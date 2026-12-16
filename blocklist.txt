@@ -1,0 +1,5 @@
+# Daftar blokir Modding Tools
+# Satu baris satu kode penanda perangkat terenkripsi.
+# Hapus barisnya untuk unblock.
+# Contoh format (ganti dengan kode asli dari laporan):
+# a3f9c1e27b4d8f05c6a91d3e7f2b4805
