@@ -1,4 +1,4 @@
 # Daftar blokir Modding Tools
 # Satu baris satu kode penanda perangkat terenkripsi.
 # a3f9c1e27b4d8f05c6a91d3e7f2b4805
-MTBL1-tWJ8lnV9pSz5z3VECC76shf7ee2qlCBkDrunwSxu3hI MTEXP1-oPGEjBkv2OGsQPpxeA
+MTBL1-tWJ8lnV9pSz5z3VECC76shf7ee2qlCBkDrunwSxu3hI MTEXP1-oPGEjBkv2OGVq7qdjQ
